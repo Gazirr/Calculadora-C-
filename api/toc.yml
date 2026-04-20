@@ -1,0 +1,10 @@
+### YamlMime:TableOfContent
+items:
+- uid: CalculadoraProject
+  name: CalculadoraProject
+  type: Namespace
+  items:
+  - uid: CalculadoraProject.Calculadora
+    name: Calculadora
+    type: Class
+memberLayout: SamePage

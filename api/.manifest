@@ -1,0 +1,10 @@
+{
+  "CalculadoraProject": "CalculadoraProject.yml",
+  "CalculadoraProject.Calculadora": "CalculadoraProject.Calculadora.yml",
+  "CalculadoraProject.Calculadora.Division(System.Int32,System.Int32)": "CalculadoraProject.Calculadora.yml",
+  "CalculadoraProject.Calculadora.Multiplicacion(System.Int32,System.Int32)": "CalculadoraProject.Calculadora.yml",
+  "CalculadoraProject.Calculadora.Potencia(System.Int32,System.Int32)": "CalculadoraProject.Calculadora.yml",
+  "CalculadoraProject.Calculadora.RaizCuadrada(System.Int32)": "CalculadoraProject.Calculadora.yml",
+  "CalculadoraProject.Calculadora.Restar(System.Int32,System.Int32)": "CalculadoraProject.Calculadora.yml",
+  "CalculadoraProject.Calculadora.Sumar(System.Int32,System.Int32)": "CalculadoraProject.Calculadora.yml"
+}

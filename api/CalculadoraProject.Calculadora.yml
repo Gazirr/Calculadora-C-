@@ -1,0 +1,563 @@
+### YamlMime:ManagedReference
+items:
+- uid: CalculadoraProject.Calculadora
+  commentId: T:CalculadoraProject.Calculadora
+  id: Calculadora
+  parent: CalculadoraProject
+  children:
+  - CalculadoraProject.Calculadora.Division(System.Int32,System.Int32)
+  - CalculadoraProject.Calculadora.Multiplicacion(System.Int32,System.Int32)
+  - CalculadoraProject.Calculadora.Potencia(System.Int32,System.Int32)
+  - CalculadoraProject.Calculadora.RaizCuadrada(System.Int32)
+  - CalculadoraProject.Calculadora.Restar(System.Int32,System.Int32)
+  - CalculadoraProject.Calculadora.Sumar(System.Int32,System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: Calculadora
+  nameWithType: Calculadora
+  fullName: CalculadoraProject.Calculadora
+  type: Class
+  source:
+    id: Calculadora
+    path: C:\Users\gabrielheralv\Desktop\Interficies\Calculadora C#\calculadora.cs
+    startLine: 7
+  assemblies:
+  - Calculadora C#
+  namespace: CalculadoraProject
+  summary: Clase que proporciona funciones matemáticas básicas para una calculadora.
+  example: []
+  syntax:
+    content: public class Calculadora
+    content.vb: Public Class Calculadora
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: CalculadoraProject.Calculadora.Sumar(System.Int32,System.Int32)
+  commentId: M:CalculadoraProject.Calculadora.Sumar(System.Int32,System.Int32)
+  id: Sumar(System.Int32,System.Int32)
+  parent: CalculadoraProject.Calculadora
+  langs:
+  - csharp
+  - vb
+  name: Sumar(int, int)
+  nameWithType: Calculadora.Sumar(int, int)
+  fullName: CalculadoraProject.Calculadora.Sumar(int, int)
+  type: Method
+  source:
+    id: Sumar
+    path: C:\Users\gabrielheralv\Desktop\Interficies\Calculadora C#\calculadora.cs
+    startLine: 106
+  assemblies:
+  - Calculadora C#
+  namespace: CalculadoraProject
+  summary: Suma dos números enteros.
+  example: []
+  syntax:
+    content: public static int Sumar(int numero1, int numero2)
+    parameters:
+    - id: numero1
+      type: System.Int32
+      description: Primer sumando.
+    - id: numero2
+      type: System.Int32
+      description: Segundo sumando.
+    return:
+      type: System.Int32
+      description: La suma de los dos números.
+    content.vb: Public Shared Function Sumar(numero1 As Integer, numero2 As Integer) As Integer
+  overload: CalculadoraProject.Calculadora.Sumar*
+  nameWithType.vb: Calculadora.Sumar(Integer, Integer)
+  fullName.vb: CalculadoraProject.Calculadora.Sumar(Integer, Integer)
+  name.vb: Sumar(Integer, Integer)
+- uid: CalculadoraProject.Calculadora.Restar(System.Int32,System.Int32)
+  commentId: M:CalculadoraProject.Calculadora.Restar(System.Int32,System.Int32)
+  id: Restar(System.Int32,System.Int32)
+  parent: CalculadoraProject.Calculadora
+  langs:
+  - csharp
+  - vb
+  name: Restar(int, int)
+  nameWithType: Calculadora.Restar(int, int)
+  fullName: CalculadoraProject.Calculadora.Restar(int, int)
+  type: Method
+  source:
+    id: Restar
+    path: C:\Users\gabrielheralv\Desktop\Interficies\Calculadora C#\calculadora.cs
+    startLine: 116
+  assemblies:
+  - Calculadora C#
+  namespace: CalculadoraProject
+  summary: Resta el segundo número del primero.
+  example: []
+  syntax:
+    content: public static int Restar(int numero1, int numero2)
+    parameters:
+    - id: numero1
+      type: System.Int32
+      description: Número minuendo.
+    - id: numero2
+      type: System.Int32
+      description: Número sustraendo.
+    return:
+      type: System.Int32
+      description: La diferencia resultante.
+    content.vb: Public Shared Function Restar(numero1 As Integer, numero2 As Integer) As Integer
+  overload: CalculadoraProject.Calculadora.Restar*
+  nameWithType.vb: Calculadora.Restar(Integer, Integer)
+  fullName.vb: CalculadoraProject.Calculadora.Restar(Integer, Integer)
+  name.vb: Restar(Integer, Integer)
+- uid: CalculadoraProject.Calculadora.Multiplicacion(System.Int32,System.Int32)
+  commentId: M:CalculadoraProject.Calculadora.Multiplicacion(System.Int32,System.Int32)
+  id: Multiplicacion(System.Int32,System.Int32)
+  parent: CalculadoraProject.Calculadora
+  langs:
+  - csharp
+  - vb
+  name: Multiplicacion(int, int)
+  nameWithType: Calculadora.Multiplicacion(int, int)
+  fullName: CalculadoraProject.Calculadora.Multiplicacion(int, int)
+  type: Method
+  source:
+    id: Multiplicacion
+    path: C:\Users\gabrielheralv\Desktop\Interficies\Calculadora C#\calculadora.cs
+    startLine: 126
+  assemblies:
+  - Calculadora C#
+  namespace: CalculadoraProject
+  summary: Multiplica dos números enteros.
+  example: []
+  syntax:
+    content: public static int Multiplicacion(int numero1, int numero2)
+    parameters:
+    - id: numero1
+      type: System.Int32
+      description: Primer factor.
+    - id: numero2
+      type: System.Int32
+      description: Segundo factor.
+    return:
+      type: System.Int32
+      description: El producto de la multiplicación.
+    content.vb: Public Shared Function Multiplicacion(numero1 As Integer, numero2 As Integer) As Integer
+  overload: CalculadoraProject.Calculadora.Multiplicacion*
+  nameWithType.vb: Calculadora.Multiplicacion(Integer, Integer)
+  fullName.vb: CalculadoraProject.Calculadora.Multiplicacion(Integer, Integer)
+  name.vb: Multiplicacion(Integer, Integer)
+- uid: CalculadoraProject.Calculadora.Division(System.Int32,System.Int32)
+  commentId: M:CalculadoraProject.Calculadora.Division(System.Int32,System.Int32)
+  id: Division(System.Int32,System.Int32)
+  parent: CalculadoraProject.Calculadora
+  langs:
+  - csharp
+  - vb
+  name: Division(int, int)
+  nameWithType: Calculadora.Division(int, int)
+  fullName: CalculadoraProject.Calculadora.Division(int, int)
+  type: Method
+  source:
+    id: Division
+    path: C:\Users\gabrielheralv\Desktop\Interficies\Calculadora C#\calculadora.cs
+    startLine: 136
+  assemblies:
+  - Calculadora C#
+  namespace: CalculadoraProject
+  summary: Divide el primer número entre el segundo.
+  example: []
+  syntax:
+    content: public static double Division(int numero1, int numero2)
+    parameters:
+    - id: numero1
+      type: System.Int32
+      description: Dividendo.
+    - id: numero2
+      type: System.Int32
+      description: Divisor (no debe ser cero).
+    return:
+      type: System.Double
+      description: El cociente de la división o NaN si el divisor es cero.
+    content.vb: Public Shared Function Division(numero1 As Integer, numero2 As Integer) As Double
+  overload: CalculadoraProject.Calculadora.Division*
+  nameWithType.vb: Calculadora.Division(Integer, Integer)
+  fullName.vb: CalculadoraProject.Calculadora.Division(Integer, Integer)
+  name.vb: Division(Integer, Integer)
+- uid: CalculadoraProject.Calculadora.Potencia(System.Int32,System.Int32)
+  commentId: M:CalculadoraProject.Calculadora.Potencia(System.Int32,System.Int32)
+  id: Potencia(System.Int32,System.Int32)
+  parent: CalculadoraProject.Calculadora
+  langs:
+  - csharp
+  - vb
+  name: Potencia(int, int)
+  nameWithType: Calculadora.Potencia(int, int)
+  fullName: CalculadoraProject.Calculadora.Potencia(int, int)
+  type: Method
+  source:
+    id: Potencia
+    path: C:\Users\gabrielheralv\Desktop\Interficies\Calculadora C#\calculadora.cs
+    startLine: 151
+  assemblies:
+  - Calculadora C#
+  namespace: CalculadoraProject
+  summary: Calcula la potencia de un número.
+  example: []
+  syntax:
+    content: public static double Potencia(int numero1, int numero2)
+    parameters:
+    - id: numero1
+      type: System.Int32
+      description: Base.
+    - id: numero2
+      type: System.Int32
+      description: Exponente.
+    return:
+      type: System.Double
+      description: Resultado de elevar la base al exponente.
+    content.vb: Public Shared Function Potencia(numero1 As Integer, numero2 As Integer) As Double
+  overload: CalculadoraProject.Calculadora.Potencia*
+  nameWithType.vb: Calculadora.Potencia(Integer, Integer)
+  fullName.vb: CalculadoraProject.Calculadora.Potencia(Integer, Integer)
+  name.vb: Potencia(Integer, Integer)
+- uid: CalculadoraProject.Calculadora.RaizCuadrada(System.Int32)
+  commentId: M:CalculadoraProject.Calculadora.RaizCuadrada(System.Int32)
+  id: RaizCuadrada(System.Int32)
+  parent: CalculadoraProject.Calculadora
+  langs:
+  - csharp
+  - vb
+  name: RaizCuadrada(int)
+  nameWithType: Calculadora.RaizCuadrada(int)
+  fullName: CalculadoraProject.Calculadora.RaizCuadrada(int)
+  type: Method
+  source:
+    id: RaizCuadrada
+    path: C:\Users\gabrielheralv\Desktop\Interficies\Calculadora C#\calculadora.cs
+    startLine: 160
+  assemblies:
+  - Calculadora C#
+  namespace: CalculadoraProject
+  summary: Calcula la raíz cuadrada de un número.
+  example: []
+  syntax:
+    content: public static double RaizCuadrada(int numero1)
+    parameters:
+    - id: numero1
+      type: System.Int32
+      description: Número del que se obtendrá la raíz.
+    return:
+      type: System.Double
+      description: La raíz cuadrada o NaN si el número es negativo.
+    content.vb: Public Shared Function RaizCuadrada(numero1 As Integer) As Double
+  overload: CalculadoraProject.Calculadora.RaizCuadrada*
+  nameWithType.vb: Calculadora.RaizCuadrada(Integer)
+  fullName.vb: CalculadoraProject.Calculadora.RaizCuadrada(Integer)
+  name.vb: RaizCuadrada(Integer)
+references:
+- uid: CalculadoraProject
+  commentId: N:CalculadoraProject
+  href: CalculadoraProject.html
+  name: CalculadoraProject
+  nameWithType: CalculadoraProject
+  fullName: CalculadoraProject
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: CalculadoraProject.Calculadora.Sumar*
+  commentId: Overload:CalculadoraProject.Calculadora.Sumar
+  href: CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Sumar_System_Int32_System_Int32_
+  name: Sumar
+  nameWithType: Calculadora.Sumar
+  fullName: CalculadoraProject.Calculadora.Sumar
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: CalculadoraProject.Calculadora.Restar*
+  commentId: Overload:CalculadoraProject.Calculadora.Restar
+  href: CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Restar_System_Int32_System_Int32_
+  name: Restar
+  nameWithType: Calculadora.Restar
+  fullName: CalculadoraProject.Calculadora.Restar
+- uid: CalculadoraProject.Calculadora.Multiplicacion*
+  commentId: Overload:CalculadoraProject.Calculadora.Multiplicacion
+  href: CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Multiplicacion_System_Int32_System_Int32_
+  name: Multiplicacion
+  nameWithType: Calculadora.Multiplicacion
+  fullName: CalculadoraProject.Calculadora.Multiplicacion
+- uid: CalculadoraProject.Calculadora.Division*
+  commentId: Overload:CalculadoraProject.Calculadora.Division
+  href: CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Division_System_Int32_System_Int32_
+  name: Division
+  nameWithType: Calculadora.Division
+  fullName: CalculadoraProject.Calculadora.Division
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.double
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: CalculadoraProject.Calculadora.Potencia*
+  commentId: Overload:CalculadoraProject.Calculadora.Potencia
+  href: CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Potencia_System_Int32_System_Int32_
+  name: Potencia
+  nameWithType: Calculadora.Potencia
+  fullName: CalculadoraProject.Calculadora.Potencia
+- uid: CalculadoraProject.Calculadora.RaizCuadrada*
+  commentId: Overload:CalculadoraProject.Calculadora.RaizCuadrada
+  href: CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_RaizCuadrada_System_Int32_
+  name: RaizCuadrada
+  nameWithType: Calculadora.RaizCuadrada
+  fullName: CalculadoraProject.Calculadora.RaizCuadrada

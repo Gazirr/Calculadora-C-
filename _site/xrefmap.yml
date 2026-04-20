@@ -1,0 +1,111 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: CalculadoraProject
+  name: CalculadoraProject
+  href: api/CalculadoraProject.html
+  commentId: N:CalculadoraProject
+  fullName: CalculadoraProject
+  nameWithType: CalculadoraProject
+- uid: CalculadoraProject.Calculadora
+  name: Calculadora
+  href: api/CalculadoraProject.Calculadora.html
+  commentId: T:CalculadoraProject.Calculadora
+  fullName: CalculadoraProject.Calculadora
+  nameWithType: Calculadora
+- uid: CalculadoraProject.Calculadora.Division(System.Int32,System.Int32)
+  name: Division(int, int)
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Division_System_Int32_System_Int32_
+  commentId: M:CalculadoraProject.Calculadora.Division(System.Int32,System.Int32)
+  name.vb: Division(Integer, Integer)
+  fullName: CalculadoraProject.Calculadora.Division(int, int)
+  fullName.vb: CalculadoraProject.Calculadora.Division(Integer, Integer)
+  nameWithType: Calculadora.Division(int, int)
+  nameWithType.vb: Calculadora.Division(Integer, Integer)
+- uid: CalculadoraProject.Calculadora.Division*
+  name: Division
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Division_
+  commentId: Overload:CalculadoraProject.Calculadora.Division
+  isSpec: "True"
+  fullName: CalculadoraProject.Calculadora.Division
+  nameWithType: Calculadora.Division
+- uid: CalculadoraProject.Calculadora.Multiplicacion(System.Int32,System.Int32)
+  name: Multiplicacion(int, int)
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Multiplicacion_System_Int32_System_Int32_
+  commentId: M:CalculadoraProject.Calculadora.Multiplicacion(System.Int32,System.Int32)
+  name.vb: Multiplicacion(Integer, Integer)
+  fullName: CalculadoraProject.Calculadora.Multiplicacion(int, int)
+  fullName.vb: CalculadoraProject.Calculadora.Multiplicacion(Integer, Integer)
+  nameWithType: Calculadora.Multiplicacion(int, int)
+  nameWithType.vb: Calculadora.Multiplicacion(Integer, Integer)
+- uid: CalculadoraProject.Calculadora.Multiplicacion*
+  name: Multiplicacion
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Multiplicacion_
+  commentId: Overload:CalculadoraProject.Calculadora.Multiplicacion
+  isSpec: "True"
+  fullName: CalculadoraProject.Calculadora.Multiplicacion
+  nameWithType: Calculadora.Multiplicacion
+- uid: CalculadoraProject.Calculadora.Potencia(System.Int32,System.Int32)
+  name: Potencia(int, int)
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Potencia_System_Int32_System_Int32_
+  commentId: M:CalculadoraProject.Calculadora.Potencia(System.Int32,System.Int32)
+  name.vb: Potencia(Integer, Integer)
+  fullName: CalculadoraProject.Calculadora.Potencia(int, int)
+  fullName.vb: CalculadoraProject.Calculadora.Potencia(Integer, Integer)
+  nameWithType: Calculadora.Potencia(int, int)
+  nameWithType.vb: Calculadora.Potencia(Integer, Integer)
+- uid: CalculadoraProject.Calculadora.Potencia*
+  name: Potencia
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Potencia_
+  commentId: Overload:CalculadoraProject.Calculadora.Potencia
+  isSpec: "True"
+  fullName: CalculadoraProject.Calculadora.Potencia
+  nameWithType: Calculadora.Potencia
+- uid: CalculadoraProject.Calculadora.RaizCuadrada(System.Int32)
+  name: RaizCuadrada(int)
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_RaizCuadrada_System_Int32_
+  commentId: M:CalculadoraProject.Calculadora.RaizCuadrada(System.Int32)
+  name.vb: RaizCuadrada(Integer)
+  fullName: CalculadoraProject.Calculadora.RaizCuadrada(int)
+  fullName.vb: CalculadoraProject.Calculadora.RaizCuadrada(Integer)
+  nameWithType: Calculadora.RaizCuadrada(int)
+  nameWithType.vb: Calculadora.RaizCuadrada(Integer)
+- uid: CalculadoraProject.Calculadora.RaizCuadrada*
+  name: RaizCuadrada
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_RaizCuadrada_
+  commentId: Overload:CalculadoraProject.Calculadora.RaizCuadrada
+  isSpec: "True"
+  fullName: CalculadoraProject.Calculadora.RaizCuadrada
+  nameWithType: Calculadora.RaizCuadrada
+- uid: CalculadoraProject.Calculadora.Restar(System.Int32,System.Int32)
+  name: Restar(int, int)
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Restar_System_Int32_System_Int32_
+  commentId: M:CalculadoraProject.Calculadora.Restar(System.Int32,System.Int32)
+  name.vb: Restar(Integer, Integer)
+  fullName: CalculadoraProject.Calculadora.Restar(int, int)
+  fullName.vb: CalculadoraProject.Calculadora.Restar(Integer, Integer)
+  nameWithType: Calculadora.Restar(int, int)
+  nameWithType.vb: Calculadora.Restar(Integer, Integer)
+- uid: CalculadoraProject.Calculadora.Restar*
+  name: Restar
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Restar_
+  commentId: Overload:CalculadoraProject.Calculadora.Restar
+  isSpec: "True"
+  fullName: CalculadoraProject.Calculadora.Restar
+  nameWithType: Calculadora.Restar
+- uid: CalculadoraProject.Calculadora.Sumar(System.Int32,System.Int32)
+  name: Sumar(int, int)
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Sumar_System_Int32_System_Int32_
+  commentId: M:CalculadoraProject.Calculadora.Sumar(System.Int32,System.Int32)
+  name.vb: Sumar(Integer, Integer)
+  fullName: CalculadoraProject.Calculadora.Sumar(int, int)
+  fullName.vb: CalculadoraProject.Calculadora.Sumar(Integer, Integer)
+  nameWithType: Calculadora.Sumar(int, int)
+  nameWithType.vb: Calculadora.Sumar(Integer, Integer)
+- uid: CalculadoraProject.Calculadora.Sumar*
+  name: Sumar
+  href: api/CalculadoraProject.Calculadora.html#CalculadoraProject_Calculadora_Sumar_
+  commentId: Overload:CalculadoraProject.Calculadora.Sumar
+  isSpec: "True"
+  fullName: CalculadoraProject.Calculadora.Sumar
+  nameWithType: Calculadora.Sumar

@@ -1,0 +1,32 @@
+{
+  "api/CalculadoraProject.Calculadora.html": {
+    "href": "api/CalculadoraProject.Calculadora.html",
+    "title": "Class Calculadora | mysite",
+    "summary": "Class Calculadora Namespace CalculadoraProject Assembly Calculadora C#.dll Clase que proporciona funciones matemáticas básicas para una calculadora. public class Calculadora Inheritance object Calculadora Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Methods Division(int, int) Divide el primer número entre el segundo. public static double Division(int numero1, int numero2) Parameters numero1 int Dividendo. numero2 int Divisor (no debe ser cero). Returns double El cociente de la división o NaN si el divisor es cero. Multiplicacion(int, int) Multiplica dos números enteros. public static int Multiplicacion(int numero1, int numero2) Parameters numero1 int Primer factor. numero2 int Segundo factor. Returns int El producto de la multiplicación. Potencia(int, int) Calcula la potencia de un número. public static double Potencia(int numero1, int numero2) Parameters numero1 int Base. numero2 int Exponente. Returns double Resultado de elevar la base al exponente. RaizCuadrada(int) Calcula la raíz cuadrada de un número. public static double RaizCuadrada(int numero1) Parameters numero1 int Número del que se obtendrá la raíz. Returns double La raíz cuadrada o NaN si el número es negativo. Restar(int, int) Resta el segundo número del primero. public static int Restar(int numero1, int numero2) Parameters numero1 int Número minuendo. numero2 int Número sustraendo. Returns int La diferencia resultante. Sumar(int, int) Suma dos números enteros. public static int Sumar(int numero1, int numero2) Parameters numero1 int Primer sumando. numero2 int Segundo sumando. Returns int La suma de los dos números."
+  },
+  "api/CalculadoraProject.html": {
+    "href": "api/CalculadoraProject.html",
+    "title": "Namespace CalculadoraProject | mysite",
+    "summary": "Namespace CalculadoraProject Classes Calculadora Clase que proporciona funciones matemáticas básicas para una calculadora."
+  },
+  "api/index.html": {
+    "href": "api/index.html",
+    "title": "API Documentation | mysite",
+    "summary": "API Documentation Welcome to the API Documentation for the Calculadora project. Use the table of contents to navigate through the namespaces and classes."
+  },
+  "docs/getting-started.html": {
+    "href": "docs/getting-started.html",
+    "title": "Getting Started | mysite",
+    "summary": "Getting Started"
+  },
+  "docs/introduction.html": {
+    "href": "docs/introduction.html",
+    "title": "Introduction | mysite",
+    "summary": "Introduction"
+  },
+  "index.html": {
+    "href": "index.html",
+    "title": "This is the HOMEPAGE. | mysite",
+    "summary": "This is the HOMEPAGE. Refer to Markdown for how to write markdown files. Quick Start Notes: Add images to the images folder if the file is referencing an image."
+  }
+}

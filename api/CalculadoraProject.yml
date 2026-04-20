@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: CalculadoraProject
+  commentId: N:CalculadoraProject
+  id: CalculadoraProject
+  children:
+  - CalculadoraProject.Calculadora
+  langs:
+  - csharp
+  - vb
+  name: CalculadoraProject
+  nameWithType: CalculadoraProject
+  fullName: CalculadoraProject
+  type: Namespace
+  assemblies:
+  - Calculadora C#
+references:
+- uid: CalculadoraProject.Calculadora
+  commentId: T:CalculadoraProject.Calculadora
+  href: CalculadoraProject.Calculadora.html
+  name: Calculadora
+  nameWithType: Calculadora
+  fullName: CalculadoraProject.Calculadora
